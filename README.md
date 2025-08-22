@@ -1,0 +1,1 @@
+This is the first Odin project thingy. It's cool and awesome, probably.
